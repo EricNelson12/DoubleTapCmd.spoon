@@ -28,3 +28,7 @@ spoon.DoubleTapCmd.delay = 0.3
 spoon.DoubleTapCmd.action = function() hs.application.launchOrFocus("Finder") end
 spoon.DoubleTapCmd:start()
 ```
+
+## License
+
+[MIT](LICENSE)

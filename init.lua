@@ -8,6 +8,7 @@ obj.__index = obj
 obj.name = "DoubleTapCmd"
 obj.version = "1.0"
 obj.author = "Eric Nelson"
+obj.license = "MIT - https://opensource.org/licenses/MIT"
 
 --- DoubleTapCmd.delay
 --- Variable
